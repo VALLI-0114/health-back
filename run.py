@@ -132,6 +132,10 @@ app.register_blueprint(profile_bp, url_prefix="/api/profile")
 
 print("✅ All blueprints registered")
 
+with app.app_context():
+    db.create_all()
+print("✅ All database tables ensured")
+
 # ================= PRODUCTION READY =================
 # Gunicorn will serve this app in production
 # No app.run() needed - Render uses: gunicorn run:app
