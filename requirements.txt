@@ -41,3 +41,5 @@ openpyxl
 joblib
 scikit-learn
 gunicorn
+psycopg[binary]
+psycopg2-binary
